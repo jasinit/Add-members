@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add Members</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Epunda+Slab:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Mozilla+Headline:wght@200..700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+   <div class="container">
+     <div class="body-wrapper">
+      <form class="add-member-form">
+        <!--Input field-->
+        <div class="header">
+         <span class="material-symbols-outlined">
+groups
+</span>
+          <div class="header-text">
+            <h2>Add Teams Members</h2>
+            <p>
+              You haven’t added any team members to your project yet. As the
+              owner of this project, you can manage team member permissions.
+            </p>
+          </div>
+        </div>
+
+        <div class="email">
+            <input type="email" name="email" placeholder="Enter an email" required autofocus>
+            <button type="submit">Send Invite</button>
+        </div>
+
+        <!--previous invites-->
+
+        <div class="previous-invites">
+            <p>Team members previously added to projects</p>
+
+            <div class="members-container">
+                <!--1st member-->
+                <div class="member-row">
+                    <div class="member-info">
+                        <div class="avatar">
+                            <img src="./images/1.avif" alt="avatar">
+                        </div>
+                        <div class="member-details">
+                            <p class="name">Lindsay Walton</p>
+                            <p class="position">Front-end Developer</p>
+                    </div>
+                    <div class="invite">
+                        <span class="material-symbols-outlined">add</span>
+                        <p>Invite</p>
+                    </div>
+                </div>
+
+                <!--2nd member-->
+                <div class="member-row">
+                    <div class="member-info">
+                        <div class="avatar">
+                            <img src="./images/3.avif" alt="avatar">
+                        </div>
+                        <div class="member-details">
+                            <p class="name">Courtney Henry</p>
+                            <p class="position">Designer</p>
+                    </div>
+                    <div class="invite">
+                        <span class="material-symbols-outlined">add</span>
+                        <p>Invite</p>
+                    </div>
+                </div>
+
+                 
+
+                <!--3rd member-->
+                 <div class="member-row">
+                    <div class="member-info">
+                        <div class="avatar">
+                            <img src="./images/2.avif" alt="avatar">
+                        </div>
+                        <div class="member-details">
+                            <p class="name">Tom Cook</p>
+                            <p class="position">Director of Product</p>
+                    </div>
+                    <div class="invite">
+                       <span class="material-symbols-outlined">add</span>
+                        <p>Invite</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </form>
+    </div>
+   </div>
+</body>
+</html>
